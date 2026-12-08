@@ -1,7 +1,7 @@
 {
-"updated": "2026-12-08 19:51 KST",
+"updated": "2026-12-09 04:31 KST",
 "start": "20250101",
-"scanned_to": "20261208",
+"scanned_to": "20261209",
 "n_filings": 33293,
 "n_docs_ok": 33011,
 "n_trades": 46685,
@@ -15,15 +15,15 @@
 "cluster": {
 "n": 18829,
 "m1": 1.83,
-"xm1": 2.91,
+"xm1": 2.9,
 "w1": 0.58,
 "xw1": 0.88
 },
 "single": {
 "n": 27856,
 "m1": 1.91,
-"xm1": -0.37,
-"w1": 0.77,
+"xm1": -0.38,
+"w1": 0.78,
 "xw1": -0.2
 }
 },
@@ -154,10 +154,10 @@
 }
 },
 "calls": {
-"dart": 55,
-"naver": 700
+"dart": 13,
+"naver": 702
 },
-"runtime_sec": 246,
+"runtime_sec": 195,
 "dropped_dates": 1017,
 "pending": {
 "docs": 0,
