@@ -1,36 +1,36 @@
 {
-"updated": "2026-12-17 14:42 KST",
+"updated": "2026-12-17 23:16 KST",
 "start": "20250101",
 "scanned_to": "20261217",
-"n_filings": 33660,
-"n_docs_ok": 33362,
-"n_trades": 47420,
-"n_sells": 22493,
-"n_stocks": 1425,
-"r30_cnt": 1646,
-"r30_amt": 333192879500,
-"r30_stocks": 291,
-"n_clusters": 632,
+"n_filings": 33709,
+"n_docs_ok": 33411,
+"n_trades": 47486,
+"n_sells": 22525,
+"n_stocks": 1426,
+"r30_cnt": 1712,
+"r30_amt": 336228950668,
+"r30_stocks": 295,
+"n_clusters": 633,
 "perf": {
 "cluster": {
-"n": 19080,
-"m1": 1.8,
+"n": 19101,
+"m1": 1.82,
 "xm1": 2.85,
 "w1": 0.52,
 "xw1": 0.81
 },
 "single": {
-"n": 28340,
+"n": 28385,
 "m1": 1.81,
-"xm1": -0.33,
-"w1": 0.74,
+"xm1": -0.34,
+"w1": 0.73,
 "xw1": -0.17
 }
 },
 "months": {
 "202612": {
-"cnt": 721,
-"amt": 155599959734
+"cnt": 787,
+"amt": 158636030902
 },
 "202608": {
 "cnt": 3293,
@@ -154,10 +154,10 @@
 }
 },
 "calls": {
-"dart": 23,
-"naver": 702
+"dart": 56,
+"naver": 700
 },
-"runtime_sec": 241,
+"runtime_sec": 203,
 "dropped_dates": 1018,
 "pending": {
 "docs": 0,
