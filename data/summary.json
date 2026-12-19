@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19 15:10 KST",
+"updated": "2026-12-19 19:45 KST",
 "start": "20250101",
 "scanned_to": "20261219",
 "n_filings": 33768,
@@ -157,7 +157,7 @@
 "dart": 15,
 "naver": 702
 },
-"runtime_sec": 214,
+"runtime_sec": 248,
 "dropped_dates": 1018,
 "pending": {
 "docs": 0,
